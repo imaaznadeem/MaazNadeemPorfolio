@@ -554,6 +554,10 @@
         width: 0;
         transition: width 3s ease-out;
       }
+      [data-theme="light"] .skill-bar {
+  border: 1px solid #d1d1d1; /* subtle gray border for visibility */
+  background: #ececec;        /* optional: light background for better contrast */
+}
       
       /* Education */
       .timeline {
@@ -709,8 +713,6 @@
         display: inline-block;
         margin: 0.5rem 0;
       }
-
-      .nav-links a::after,
       .contact-card a::after {
         content: "";
         position: absolute;
@@ -723,8 +725,6 @@
         transform-origin: right;
         transition: transform 0.3s ease-in-out;
       }
-
-      .nav-links a:hover::after,
       .contact-card a:hover::after {
         transform: scaleX(1);
         transform-origin: left;
